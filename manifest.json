@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "generated": "2026-08-13",
+  "source": "Protomaps Basemap (planet build 20260812)",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "baseUrl": "https://github.com/chinakid2k/fitforge-maps/releases/download/maps-v1/",
+  "cities": [
+    {
+      "id": "beijing",
+      "name": "Beijing",
+      "nameLocal": "北京",
+      "file": "beijing.pmtiles",
+      "bytes": 50361560,
+      "sha256": "4c97531a7109bdb9099420173d6b2191926a565e5049bd478d673f1fbc8a1a9b",
+      "bbox": [
+        115.9,
+        39.5,
+        116.9,
+        40.3
+      ],
+      "minZoom": 0,
+      "maxZoom": 15
+    },
+    {
+      "id": "shanghai",
+      "name": "Shanghai",
+      "nameLocal": "上海",
+      "file": "shanghai.pmtiles",
+      "bytes": 40138557,
+      "sha256": "091be6b9d3656feafdd80855b2a710e5f4379b1ef8939555a3ad6d84e808ef7c",
+      "bbox": [
+        121.0,
+        30.85,
+        121.95,
+        31.55
+      ],
+      "minZoom": 0,
+      "maxZoom": 15
+    },
+    {
+      "id": "guangzhou",
+      "name": "Guangzhou",
+      "nameLocal": "广州",
+      "file": "guangzhou.pmtiles",
+      "bytes": 33619621,
+      "sha256": "5b9fb26863fff4d1d70b8473ba0f97574ae78574f6dae7bb41314830403d8d3f",
+      "bbox": [
+        112.95,
+        22.85,
+        113.72,
+        23.45
+      ],
+      "minZoom": 0,
+      "maxZoom": 15
+    },
+    {
+      "id": "shenzhen",
+      "name": "Shenzhen",
+      "nameLocal": "深圳",
+      "file": "shenzhen.pmtiles",
+      "bytes": 39453053,
+      "sha256": "8cb9226782ecbc11463085a8c368ccad54d758157e70840ea15f7a0c05b4f417",
+      "bbox": [
+        113.75,
+        22.4,
+        114.45,
+        22.88
+      ],
+      "minZoom": 0,
+      "maxZoom": 15
+    },
+    {
+      "id": "hangzhou",
+      "name": "Hangzhou",
+      "nameLocal": "杭州",
+      "file": "hangzhou.pmtiles",
+      "bytes": 20879921,
+      "sha256": "04f58c9ddc8265e5800b72d24b2455cf660fe75f2e324135d112c976292db6f3",
+      "bbox": [
+        119.95,
+        30.1,
+        120.45,
+        30.45
+      ],
+      "minZoom": 0,
+      "maxZoom": 15
+    }
+  ]
+}
